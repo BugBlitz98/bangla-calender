@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Bangla Calendar 2027</title>
+  <style>
+    :root {
+      --bg: #fff9fb;
+      --card: #ffffff;
+      --primary: #8a102d;
+      --accent: #b85d00;
+      --text: #1f1419;
+      --muted: #5f4c55;
+      --border: #eedce4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0a14;
+        --card: #1a1222;
+        --primary: #ff7a9b;
+        --accent: #fcd34d;
+        --text: #f7eef3;
+        --muted: #c2b0ba;
+        --border: #332540;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+      color: var(--primary);
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    a { color: var(--primary); }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>App:</strong> Bangla Calendar 2027 (West Bengal Panjika)</p>
+      <p class="meta"><strong>Package ID:</strong> com.visuolabs.banglacalender</p>
+      <p class="meta"><strong>Developer:</strong> VisuoLabs</p>
+      <span class="badge">Effective Date: December 20, 2026</span>
+    </header>
+
+    <p>
+      Thank you for using <strong>Bangla Calendar 2027</strong> ("the App"). Your privacy is important to us.
+      This Privacy Policy explains what information the App accesses, how it is handled, and your choices.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>We do not collect, store on our servers, sell, or share any personal information.</strong>
+      The App does not require sign-in or account creation, and it does not collect your name, email address,
+      phone number, contacts, photos, precise location, microphone audio, or advertising identifiers.
+    </p>
+
+    <h2>2. Permissions Used</h2>
+    <p>The App requests only minimal, standard network permissions required for core functionality:</p>
+    <ul>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> Used solely to fetch live Panjika details (such as Tithi, Paksha, Nakshatra, and Hijri date equivalents) for requested calendar dates.</li>
+      <li><strong>Network State (<code>ACCESS_NETWORK_STATE</code>):</strong> Used to detect connectivity and gracefully fall back to the built-in offline Panjika calculation engine when offline.</li>
+    </ul>
+    <p>The App does <strong>not</strong> request camera, location, contacts, storage, SMS, or notification permissions.</p>
+
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>To keep the App fast and usable offline, the following non-personal data is stored strictly on your device:</p>
+    <ul>
+      <li>Your display preferences (selected language/numerals, glossy theme, and onboarding completion status).</li>
+      <li>Festivals and observances you choose to bookmark.</li>
+      <li>Cached calendar and Panjika date lookups to reduce network usage.</li>
+    </ul>
+    <p>
+      You can delete all locally stored data at any time by clearing the App's storage in your Android device settings
+      or by uninstalling the App.
+    </p>
+
+    <h2>4. Live Calendar Lookups</h2>
+    <p>
+      When connected to the internet, the App sends only a calendar date string (for example, <code>2027-04-15</code>)
+      to retrieve corresponding Panjika and date-conversion data. No user identifier or device profile is attached to
+      these requests. As with any standard internet request, your IP address may be processed briefly by the receiving
+      server infrastructure solely to deliver the response.
+    </p>
+
+    <h2>5. Celebration Card Sharing</h2>
+    <p>
+      When you tap to share a festival greeting card, the App generates a high-resolution PNG image temporarily inside
+      your device's private cache folder and hands it to the Android system share sheet using a secure
+      <code>FileProvider</code> URI only when you initiate sharing. Images are never uploaded to our servers.
+    </p>
+
+    <h2>6. Third-Party Services, Ads &amp; Analytics</h2>
+    <p>
+      The App does not integrate third-party advertising networks, behavioral tracking tools, or analytics SDKs.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Bangla Calendar 2027 is suitable for users of all ages. Because we do not collect personal information from
+      anyone, we do not knowingly collect personal data from children under 13.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time if App features change. Any updates will be posted on this
+      page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have any questions or concerns about this Privacy Policy, please contact us at:<br />
+      <strong>Email:</strong> <a href="mailto:animeshmanna175@gmail.com">animeshmanna175@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026–2027 VisuoLabs · Bangla Calendar 2027 (<code>com.visuolabs.banglacalender</code>)
+    </footer>
+  </main>
+</body>
+</html>
